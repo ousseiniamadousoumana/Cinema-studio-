@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080d16" />
+  <meta name="description" content="CINEMA STUDIO AI — Studio personnel de préproduction audiovisuelle." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>CINEMA STUDIO AI</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">CS<span>+</span></div><div><strong>CINEMA STUDIO</strong><small>AI · PRODUCTION WORKSPACE</small></div></div>
+      <div class="workspace-label">ESPACE DE TRAVAIL</div>
+      <nav class="nav">
+        <button class="nav-item active" data-page="dashboard"><span>▦</span> Tableau de bord</button>
+        <button class="nav-item" data-page="projects"><span>▣</span> Mes projets</button>
+        <button class="nav-item" data-page="bibles"><span>▤</span> Bibles</button>
+        <button class="nav-item" data-page="breakdown"><span>⌘</span> Découpage technique</button>
+        <button class="nav-item" data-page="assistant"><span>✧</span> Assistant ChatGPT <i class="new-tag">IA</i></button>
+        <button class="nav-item" data-page="library"><span>▧</span> Bibliothèque</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="storage-card"><div class="storage-icon">◈</div><div><b>Stockage local</b><small>Vos données restent sur cet appareil</small></div><span class="status-dot"></span></div><button class="nav-item" data-page="settings"><span>⚙</span> Paramètres</button><div class="version">CINEMA STUDIO AI <span>v0.2.0 · FONDATIONS</span></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="breadcrumbs"><span>Studio</span><b>/</b><strong id="breadcrumb">Tableau de bord</strong></div><div class="top-actions"><span class="offline-pill"><i></i> Mode local</span><button class="icon-btn" title="Aide">?</button><div class="avatar">CS</div></div></header>
+      <section class="page-content" id="pageContent"></section>
+      <footer class="footer">CINEMA STUDIO AI <span>·</span> Votre studio de préproduction, en toute liberté.</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <dialog id="projectDialog" class="modal"><form method="dialog" id="projectForm"><div class="modal-head"><div><span class="eyebrow">NOUVEAU DOSSIER</span><h2>Créer un projet</h2><p>Définissez les premières informations de votre production.</p></div><button class="icon-btn close-dialog" value="cancel">×</button></div><div class="form-grid"><label class="full">Nom du projet<input name="name" required placeholder="Ex. L'Héritage du silence" /></label><label>Type de vidéo<select name="type"><option>Long-métrage</option><option>Court-métrage</option><option>Série</option><option>Web-série</option><option>Documentaire</option><option>Vidéo explicative</option><option>Vidéo éducative</option><option>Vidéo islamique</option><option>YouTube</option><option>Publicité</option><option>Clip musical</option><option>Reportage</option><option>Animation</option><option>Autre</option></select></label><label>Statut<select name="status"><option>Brouillon</option><option>En préparation</option><option>Validé</option><option>Terminé</option></select></label><label class="full">Synopsis / description<textarea name="description" rows="3" placeholder="Présentez brièvement votre projet..."></textarea></label></div><div class="modal-actions"><button class="btn secondary" value="cancel">Annuler</button><button class="btn primary" type="submit">Créer le projet <span>→</span></button></div></form></dialog>
+  <dialog id="itemDialog" class="modal"><form method="dialog" id="itemForm"><div class="modal-head"><div><span class="eyebrow" id="itemEyebrow">NOUVEL ÉLÉMENT</span><h2 id="itemTitle">Ajouter</h2><p id="itemDescription">Complétez les informations.</p></div><button class="icon-btn close-dialog" value="cancel">×</button></div><div id="itemFields" class="form-grid"></div><div class="modal-actions"><button class="btn secondary" value="cancel">Annuler</button><button class="btn primary" type="submit">Enregistrer <span>→</span></button></div></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
