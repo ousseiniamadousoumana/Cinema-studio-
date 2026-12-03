@@ -1,0 +1,11 @@
+{
+  "name": "CINEMA STUDIO AI",
+  "short_name": "Cinema Studio",
+  "description": "Studio personnel de préproduction audiovisuelle",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080d16",
+  "theme_color": "#080d16",
+  "lang": "fr",
+  "icons": []
+}
